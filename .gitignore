@@ -1,0 +1,8 @@
+checkpoints/
+data/hobart/
+__pycache__/
+*.py[cod]
+.ipynb_checkpoints/
+outputs/
+runtime_local/
+diagnostics_local/

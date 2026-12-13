@@ -1,0 +1,13 @@
+evaluation_partition,observation_type,field_name,n
+test,interface,body_signed_distance,476
+test,interface,stratigraphic_coordinate,707
+test,unit,body_signed_distance,1026
+test,unit,stratigraphic_coordinate,945
+train,interface,body_signed_distance,1208
+train,interface,stratigraphic_coordinate,1772
+train,unit,body_signed_distance,1594
+train,unit,stratigraphic_coordinate,1519
+validation,interface,body_signed_distance,401
+validation,interface,stratigraphic_coordinate,626
+validation,unit,body_signed_distance,537
+validation,unit,stratigraphic_coordinate,510

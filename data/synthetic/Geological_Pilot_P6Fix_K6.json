@@ -1,0 +1,189 @@
+{
+  "version": 1,
+  "study": "Geological synthetic pilot: concordant sheet with curved transgressive ramp",
+  "geological_vocabulary": {
+    "host_units": "synthetic lithostratigraphic analogue units, not formal real-world formations",
+    "relative_order": "unit 1 oldest/lower to unit 6 youngest/upper",
+    "interfaces": "five adjacent synthetic host-stratigraphic contacts",
+    "body_contact": "external contact of a laterally tapered sheet with one curved transgressive ramp",
+    "scalar_code_note": "Internal decoder rank codes only; not age, elevation, or measured stratigraphic values."
+  },
+  "host_units": [
+    {
+      "unit_id": 1,
+      "name": "Lower sandstone",
+      "relative_order": 1,
+      "source_unit_ids": [
+        1
+      ]
+    },
+    {
+      "unit_id": 2,
+      "name": "Lower siltstone",
+      "relative_order": 2,
+      "source_unit_ids": [
+        2
+      ]
+    },
+    {
+      "unit_id": 3,
+      "name": "Middle mudstone",
+      "relative_order": 3,
+      "source_unit_ids": [
+        3
+      ]
+    },
+    {
+      "unit_id": 4,
+      "name": "Upper sandstone",
+      "relative_order": 4,
+      "source_unit_ids": [
+        4
+      ]
+    },
+    {
+      "unit_id": 5,
+      "name": "Upper siltstone",
+      "relative_order": 5,
+      "source_unit_ids": [
+        5
+      ]
+    },
+    {
+      "unit_id": 6,
+      "name": "Cap mudstone",
+      "relative_order": 6,
+      "source_unit_ids": [
+        6
+      ]
+    }
+  ],
+  "interfaces": [
+    {
+      "interface_id": "host_q_1",
+      "name": "synthetic host interface 1",
+      "older_unit_id": 1,
+      "younger_unit_id": 2,
+      "relative_order": 1,
+      "scalar_code": 1.0
+    },
+    {
+      "interface_id": "host_q_2",
+      "name": "synthetic host interface 2",
+      "older_unit_id": 2,
+      "younger_unit_id": 3,
+      "relative_order": 2,
+      "scalar_code": 2.0
+    },
+    {
+      "interface_id": "host_q_3",
+      "name": "synthetic host interface 3",
+      "older_unit_id": 3,
+      "younger_unit_id": 4,
+      "relative_order": 3,
+      "scalar_code": 3.0
+    },
+    {
+      "interface_id": "host_q_4",
+      "name": "synthetic host interface 4",
+      "older_unit_id": 4,
+      "younger_unit_id": 5,
+      "relative_order": 4,
+      "scalar_code": 4.0
+    },
+    {
+      "interface_id": "host_q_5",
+      "name": "synthetic host interface 5",
+      "older_unit_id": 5,
+      "younger_unit_id": 6,
+      "relative_order": 5,
+      "scalar_code": 5.0
+    }
+  ],
+  "body": {
+    "name": "Geological pilot sill complex",
+    "class_id": 7,
+    "field_name": "body_signed_distance",
+    "inside_role": "intrusion",
+    "outside_role": "host rock",
+    "contact_id": "body_boundary"
+  },
+  "fields": {
+    "body": "body_signed_distance",
+    "host": "stratigraphic_coordinate"
+  },
+  "input": {
+    "source_observations": "datasets/sill_complex/SILL_SYN_GEO_PILOT/observations/Geological_Pilot_Observations.csv",
+    "source_lineage": "independent analytical reference model; area-weighted contacts and fixed virtual-well interval midpoints",
+    "coordinate_columns": {
+      "network": [
+        "x",
+        "y",
+        "z"
+      ],
+      "physical": [
+        "x_physical",
+        "y_physical",
+        "z_physical"
+      ]
+    },
+    "coordinate_bounds": [
+      [
+        0.0,
+        2000.0
+      ],
+      [
+        0.0,
+        2000.0
+      ],
+      [
+        -800.0,
+        0.0
+      ]
+    ],
+    "orientation_columns": [
+      "normal_x",
+      "normal_y",
+      "normal_z"
+    ],
+    "orientation_frame": "physical",
+    "observation_types": {
+      "interface": "synthetic contact position",
+      "orientation": "synthetic physical field-gradient orientation",
+      "unit": "field-specific lithology interval midpoint"
+    },
+    "field_aliases": {
+      "host": "stratigraphic_coordinate",
+      "host_stratigraphic_contact": "stratigraphic_coordinate",
+      "body": "body_signed_distance",
+      "intrusion": "body_signed_distance",
+      "sill_contact": "body_signed_distance"
+    },
+    "lithology_interval_unit_id_semantics": "Host unit IDs 1..6; Body union ID 7; rows explicitly name their field role",
+    "interface_aliases": {},
+    "interface_target_input_note": "Host contact target is relative rank 1..5; not an absolute geological scalar.",
+    "lithology_class_mapping": {
+      "host_unit_1": {
+        "unit_id": 1
+      },
+      "host_unit_2": {
+        "unit_id": 2
+      },
+      "host_unit_3": {
+        "unit_id": 3
+      },
+      "host_unit_4": {
+        "unit_id": 4
+      },
+      "host_unit_5": {
+        "unit_id": 5
+      },
+      "host_unit_6": {
+        "unit_id": 6
+      },
+      "synthetic_sill_complex": {
+        "role": "body"
+      }
+    }
+  }
+}

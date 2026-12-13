@@ -1,0 +1,38 @@
+{
+  "total_rows": 11321,
+  "partition_counts": {
+    "train": 6093,
+    "test": 3154,
+    "validation": 2074
+  },
+  "train_rows": 6093,
+  "holdout_rows": 5228,
+  "whole_well_sources": 169,
+  "train_wells": 86,
+  "validation_wells": 29,
+  "test_wells": 54,
+  "body_contacts_train": 1208,
+  "host_contacts_train_by_interface": {
+    "host_q_1": 346,
+    "host_q_2": 364,
+    "host_q_3": 362,
+    "host_q_4": 355,
+    "host_q_5": 345
+  },
+  "body_inside_train_points": 75,
+  "body_outside_train_points": 1519,
+  "host_unit_train_points": {
+    "1.0": 258,
+    "2.0": 247,
+    "3.0": 259,
+    "4.0": 254,
+    "5.0": 243,
+    "6.0": 258
+  },
+  "orientation_missing_contact_rows": 221,
+  "duplicate_source_split_violations": 0,
+  "fixed_profile_buffer_m": 45.0,
+  "holdout_profile_x_m": 1000.0,
+  "holdout_profile_y_m": 1000.0,
+  "reference_grid_training_labels": false
+}
